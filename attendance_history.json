@@ -12994,5 +12994,79 @@
         "percentage": 100.0
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "overall_percentage": 79.59,
+    "total_classes_conducted": 49,
+    "classes_attended": 39,
+    "shortage_subjects": [
+      "Cloud Computing",
+      "Machine Learning",
+      "Fundamentals of Satellite Communications",
+      "Cryptography & Network Security Lab"
+    ],
+    "subjects": [
+      {
+        "subject": "Compiler Design",
+        "classes_held": 5,
+        "classes_present": 4,
+        "percentage": 80.0
+      },
+      {
+        "subject": "Cloud Computing",
+        "classes_held": 5,
+        "classes_present": 3,
+        "percentage": 60.0
+      },
+      {
+        "subject": "Cryptography & Network Security",
+        "classes_held": 4,
+        "classes_present": 4,
+        "percentage": 100.0
+      },
+      {
+        "subject": "Machine Learning",
+        "classes_held": 6,
+        "classes_present": 4,
+        "percentage": 66.7
+      },
+      {
+        "subject": "Natural Language Processing",
+        "classes_held": 6,
+        "classes_present": 5,
+        "percentage": 83.3
+      },
+      {
+        "subject": "Fundamentals of Satellite Communications",
+        "classes_held": 2,
+        "classes_present": 1,
+        "percentage": 50.0
+      },
+      {
+        "subject": "Cloud Computing Lab",
+        "classes_held": 6,
+        "classes_present": 6,
+        "percentage": 100.0
+      },
+      {
+        "subject": "Cryptography & Network Security Lab",
+        "classes_held": 6,
+        "classes_present": 3,
+        "percentage": 50.0
+      },
+      {
+        "subject": "Soft Skills",
+        "classes_held": 6,
+        "classes_present": 6,
+        "percentage": 100.0
+      },
+      {
+        "subject": "Technical Paper Writing & IPR",
+        "classes_held": 3,
+        "classes_present": 3,
+        "percentage": 100.0
+      }
+    ]
   }
 ]
